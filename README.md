@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Santiago 👋
 
-<!--
-**santmsn/santmsn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Engineering student at ULACIT (Costa Rica) and AI engineer at Comunicación Constante.
+I build chatbots and automations with LLMs, and I'm on a Generative AI + Cloud path with Microsoft Azure.
 
-Here are some ideas to get you started:
+## 🔨 Projects
+- **[Happy Dent Chatbot](https://github.com/santmsn/genai-especializacion/tree/main/proyecto-1-chatbot)**: customer service bot for a dental clinic.
+  OpenAI API · FastAPI · SQLite · Streamlit · pytest. [Live demo](https://happydent-santmsn.streamlit.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently learning
+- Azure Fundamentals (AZ-900)
+- Data structures and algorithms
+
+## 🛠️ Stack
+Python · FastAPI · SQLite · Streamlit · Git · OpenAI API · n8n
